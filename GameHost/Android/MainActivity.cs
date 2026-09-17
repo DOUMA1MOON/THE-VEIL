@@ -47,11 +47,11 @@ public sealed class MainActivity : Activity
         try
         {
             _runtime = DefaultGameHostComposition.Create().CreateRuntime();
-            _audio = new AndroidAudioPlayer(this, Assets);
+            _audio = new AndroidAudioPlayer(this, Assets!);
             _save = new AndroidSessionSave(this);
             await _runtime.StartAsync(_lifetime.Token);
 
-            var localization = HostLocalization.Load(Assets);
+            var localization = HostLocalization.Load(Assets!);
             var settingsPrefs = GetSharedPreferences("the_veil_settings_v1", FileCreationMode.Private)!;
             _language = settingsPrefs.GetString("language", Java.Util.Locale.Default?.Language ?? "ru") ?? "ru";
             if (_language is not ("ru" or "uz" or "en")) _language = "ru";
@@ -107,7 +107,7 @@ public sealed class MainActivity : Activity
             _scene.GameplayEvent += OnGameplayEvent;
             _scene.SaveStateChanged += OnSaveStateChanged;
             _scene.Mode = mode;
-            _mobileControls ??= new MobileControlsView(this, input, HostLocalization.Load(Assets));
+            _mobileControls ??= new MobileControlsView(this, input, HostLocalization.Load(Assets!));
             var root = new global::Android.Widget.FrameLayout(this);
             _gameRoot = root;
             root.AddView(_scene, new global::Android.Widget.FrameLayout.LayoutParams(-1, -1));

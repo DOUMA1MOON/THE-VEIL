@@ -48,7 +48,7 @@ internal sealed class StartupSequenceView
         _inputLocked = true;
         root.RemoveAllViews();
         var motto = new TextView(_activity) { Text = _localization.Text("intro.motto") };
-        motto.SetGravity(GravityFlags.Center);
+        motto.Gravity = GravityFlags.Center;
         motto.TextSize = 24;
         motto.SetTextColor(Color.White);
         motto.SetPadding(48, 48, 48, 48);
@@ -106,7 +106,7 @@ internal sealed class StartupSequenceView
         else
         {
             var status = new TextView(_activity) { Text = _localization.Text(statusKey) };
-            status.SetGravity(GravityFlags.Center);
+            status.Gravity = GravityFlags.Center;
             status.TextSize = 18;
             status.SetTextColor(Color.White);
             status.SetPadding(24, 24, 24, 24);
@@ -161,7 +161,7 @@ internal sealed class StartupSequenceView
     private void AddTitle(LinearLayout root, string key)
     {
         var title = new TextView(_activity) { Text = _localization.Text(key) };
-        title.SetGravity(GravityFlags.Center);
+        title.Gravity = GravityFlags.Center;
         title.TextSize = 32;
         title.SetTextColor(Color.White);
         root.AddView(title);
@@ -186,7 +186,7 @@ internal sealed class StartupSequenceView
         {
             Text = $"{_localization.Text("app.title")}\n\n{ex.Message}"
         };
-        status.SetGravity(GravityFlags.Center);
+        status.Gravity = GravityFlags.Center;
         status.TextSize = 18;
         status.SetTextColor(Color.White);
         root.AddView(status, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.MatchParent));

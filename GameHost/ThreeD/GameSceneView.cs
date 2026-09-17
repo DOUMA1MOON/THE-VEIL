@@ -63,7 +63,7 @@ internal sealed class GameSceneView : GLSurfaceView
         private float _jumpVelocity;
         private long _last;
         private float _footstepClock;
-        private MobileInputState _previous;
+        private MobileInputState _previous = default;
         private bool _paused;
         private bool _aim;
         private float _saveClock;
@@ -100,7 +100,7 @@ internal sealed class GameSceneView : GLSurfaceView
 
         public SceneRenderer(Context context, IMobileInputRouter input, Action<string> onEvent, Action<GameSceneSaveState> onSave, GameSceneSaveState? initialState)
         {
-            _context = context; _input = input; _event = onEvent; _saveEvent = onSave;
+            _context = context; _input = input; _event = onEvent; _saveEvent = onSave; _previous = default;
             if (initialState is not null) { _px = initialState.X; _py = initialState.Y; _pz = initialState.Z; _yaw = initialState.Yaw; _pitch = initialState.Pitch; _mode = initialState.Mode; _ammo = Math.Clamp(initialState.Ammo, 0, _maxAmmo); _targetDefeated = initialState.TargetDefeated; _health = Math.Clamp(initialState.PlayerHealth, 1, 100); _stamina = Math.Clamp(initialState.Stamina, 0f, 100f); }
             var prefs = context.GetSharedPreferences("the_veil_settings_v1", FileCreationMode.Private);
             _cameraSensitivity = Math.Clamp(prefs?.GetFloat("camera_sensitivity", 2.4f) ?? 2.4f, 0.5f, 5f);
@@ -325,9 +325,9 @@ internal sealed class GameSceneView : GLSurfaceView
             GLES20.GlUniformMatrix4fv(_uMvp,1,false,mvp,0);
             GLES20.GlUniform4fv(_uColor,1,new[]{0.82f,0.88f,1f,1f},0);
             GLES20.GlUniform1f(_uLighting, 0f);
-            stars.Bind(_aPosition);
+            stars.Bind(_aPosition, _aNormal);
             GLES20.GlDrawArrays(GLES20.GlPoints,0,stars.VertexCount);
-            stars.Unbind(_aPosition);
+            stars.Unbind(_aPosition, _aNormal);
         }
 
         private void DrawGround(float[] vp)
@@ -357,7 +357,7 @@ internal sealed class GameSceneView : GLSurfaceView
 
         private Mesh LoadObj(string assetPath)
         {
-            using var stream = _context.Assets.Open(assetPath);
+            using var stream = _context.Assets!.Open(assetPath);
             using var reader = new StreamReader(stream);
             var vertices = new List<float>();
             var output = new List<float>();
@@ -457,10 +457,10 @@ internal sealed class GameSceneView : GLSurfaceView
             if(data.Length%3!=0 || normals.Length!=data.Length) throw new ArgumentException("Mesh position/normal buffers must match.");
             // VertexCount is derived from the immutable vertex data.
             _vertexCount = data.Length / 3;
-            _vertexBuffer=ByteBuffer.AllocateDirect(data.Length*4).Order(ByteOrder.NativeOrder()).AsFloatBuffer();
-            _vertexBuffer.Put(data).Position(0);
-            _normalBuffer=ByteBuffer.AllocateDirect(normals.Length*4).Order(ByteOrder.NativeOrder()).AsFloatBuffer();
-            _normalBuffer.Put(normals).Position(0);
+            _vertexBuffer=ByteBuffer.AllocateDirect(data.Length*4)!.Order(ByteOrder.NativeOrder()!).AsFloatBuffer()!;
+            _vertexBuffer.Put(data); _vertexBuffer.Position(0);
+            _normalBuffer=ByteBuffer.AllocateDirect(normals.Length*4)!.Order(ByteOrder.NativeOrder()!).AsFloatBuffer()!;
+            _normalBuffer.Put(normals); _normalBuffer.Position(0);
         }
         public void Bind(int positionLocation,int normalLocation)
         {

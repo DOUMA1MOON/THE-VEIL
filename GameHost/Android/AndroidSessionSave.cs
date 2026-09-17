@@ -66,7 +66,7 @@ internal sealed class AndroidSessionSave
     private void Save(string key, GameSceneSaveState state)
     {
         var json = JsonSerializer.Serialize(state, JsonOptions);
-        _prefs.Edit()!.PutString(key, json)!.PutLong(key + "_saved_at", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()).Apply();
+        _prefs.Edit()!.PutString(key, json)!.PutLong(key + "_saved_at", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds())!.Apply();
     }
 
     private GameSceneSaveState? Load(string key)

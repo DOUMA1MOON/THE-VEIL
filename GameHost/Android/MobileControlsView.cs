@@ -23,7 +23,7 @@ internal sealed class MobileControlsView
     {
         var root = new FrameLayout(_activity);
         root.SetBackgroundColor(Color.Transparent);
-        root.ViewTreeObserver.GlobalLayout += (_, _) => ApplyResponsiveSizes(root);
+        root.ViewTreeObserver!.GlobalLayout += (_, _) => ApplyResponsiveSizes(root);
         AddJoystick(root, MobileInputAction.Move, GravityFlags.Left | GravityFlags.Bottom, "ui.controls.movement");
         AddJoystick(root, MobileInputAction.Look, GravityFlags.Right | GravityFlags.Bottom, "ui.controls.camera");
         AddButton(root, MobileInputAction.Attack, "ui.controls.attack", GravityFlags.Right | GravityFlags.CenterVertical);
