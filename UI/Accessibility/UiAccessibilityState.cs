@@ -1,0 +1,1 @@
+namespace Game.UI.Accessibility;public sealed record UiAccessibilityState(float UiScale=1f,float TextScale=1f,float SubtitleScale=1f,bool ReducedMotion=false,bool HighContrast=false){public UiAccessibilityState Normalized()=>this with {UiScale=Math.Clamp(UiScale,.75f,1.75f),TextScale=Math.Clamp(TextScale,.75f,2f),SubtitleScale=Math.Clamp(SubtitleScale,.75f,2.5f)};}

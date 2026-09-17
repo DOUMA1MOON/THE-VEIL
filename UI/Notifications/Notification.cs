@@ -1,0 +1,1 @@
+namespace Game.UI.Notifications;public enum NotificationPriority{Low,Normal,Important,Critical}public sealed record NotificationVm(string MessageKey,NotificationPriority Priority,long DurationMs=3200);

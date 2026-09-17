@@ -1,0 +1,35 @@
+{
+  "modules": {
+    "World": true,
+    "Characters": true,
+    "NPC": true,
+    "Combat": true,
+    "Inventory": true,
+    "Quests": true,
+    "Dialogue": true,
+    "Nexus": true,
+    "Audio": true,
+    "Localization": true,
+    "Settings": true,
+    "SaveSystem": true,
+    "UI": true,
+    "Story": true
+  },
+  "csharp_balance_errors": [],
+  "broken_project_references": [],
+  "titles": {
+    "ru.properties": "THE VEIL",
+    "uz.properties": "THE VEIL",
+    "en.properties": "THE VEIL"
+  },
+  "icon_exists": true,
+  "toa_nexus_story_integration": {
+    "canonical_origin_integrated": true,
+    "gradual_reveal": true,
+    "main_story_preserved": true,
+    "playable_reveal_timeline": "Story/ToaNexus/PLAYABLE_REVEAL_TIMELINE.md",
+    "reveal_rules": "Story/ToaNexus/ToaNexusRevealRules.cs",
+    "new_flags": "Story/ToaNexus/ToaNexusStoryFlags.cs",
+    "full_origin_not_exposed_at_start": true
+  }
+}

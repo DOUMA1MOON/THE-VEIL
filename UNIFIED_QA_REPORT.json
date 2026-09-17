@@ -1,0 +1,169 @@
+{
+  "modules": {
+    "Audio": true,
+    "Characters": true,
+    "Combat": true,
+    "Dialogue": true,
+    "Inventory": true,
+    "Localization": true,
+    "NPC": true,
+    "Nexus": true,
+    "Quests": true,
+    "SaveSystem": true,
+    "Settings": true,
+    "UI": true,
+    "World": true
+  },
+  "file_count": 592,
+  "csharp_count": 431,
+  "path_conflicts": [],
+  "static_marker_hits": [],
+  "csharp_balance_errors": [],
+  "project_reference_checks": [
+    [
+      "Nexus/Nexus.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "Nexus/Nexus.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Nexus/Nexus.csproj",
+      "../NPC/NPC.csproj",
+      true
+    ],
+    [
+      "Nexus/Nexus.csproj",
+      "../Combat/Combat.csproj",
+      true
+    ],
+    [
+      "Nexus/Nexus.csproj",
+      "../Inventory/Inventory.csproj",
+      true
+    ],
+    [
+      "Nexus/Nexus.csproj",
+      "../Quests/Quests.csproj",
+      true
+    ],
+    [
+      "Inventory/Inventory.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "Inventory/Inventory.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Inventory/Inventory.csproj",
+      "../NPC/NPC.csproj",
+      true
+    ],
+    [
+      "Inventory/Inventory.csproj",
+      "../Combat/Combat.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../NPC/NPC.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../Combat/Combat.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../Inventory/Inventory.csproj",
+      true
+    ],
+    [
+      "Dialogue/Dialogue.csproj",
+      "../Quests/Quests.csproj",
+      true
+    ],
+    [
+      "NPC/NPC.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "NPC/NPC.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Combat/Combat.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "Combat/Combat.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Combat/Combat.csproj",
+      "../NPC/NPC.csproj",
+      true
+    ],
+    [
+      "Quests/Quests.csproj",
+      "../World/World.csproj",
+      true
+    ],
+    [
+      "Quests/Quests.csproj",
+      "../Characters/Characters.csproj",
+      true
+    ],
+    [
+      "Quests/Quests.csproj",
+      "../NPC/NPC.csproj",
+      true
+    ],
+    [
+      "Quests/Quests.csproj",
+      "../Combat/Combat.csproj",
+      true
+    ],
+    [
+      "Quests/Quests.csproj",
+      "../Inventory/Inventory.csproj",
+      true
+    ],
+    [
+      "Quests/Tests/Quests.Tests.csproj",
+      "../Quests.csproj",
+      true
+    ],
+    [
+      "Settings/Tests/Settings.Tests.csproj",
+      "../Settings.csproj",
+      true
+    ],
+    [
+      "Nexus/Tests/Nexus.Tests.csproj",
+      "../Nexus.csproj",
+      true
+    ]
+  ]
+}

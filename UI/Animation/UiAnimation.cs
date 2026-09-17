@@ -1,0 +1,1 @@
+namespace Game.UI.Animation;public enum UiAnimationType{Fade,Slide,Scale,PanelTransition,ButtonFeedback,Notification,Dialogue}public sealed record UiAnimationSpec(UiAnimationType Type,long DurationMs,bool ReducedMotion);

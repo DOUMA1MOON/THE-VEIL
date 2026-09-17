@@ -1,0 +1,13 @@
+{
+  "name": "UI",
+  "version": "1.0.0",
+  "type": "presentation-module",
+  "ownsGameplayLogic": false,
+  "duplicateSystems": [],
+  "languages": ["ru", "uz", "en"],
+  "platforms": ["pc", "controller", "mobile-ready"],
+  "integrations": [
+    "World", "Characters", "NPC", "Combat", "Inventory", "Quests",
+    "Dialogue", "Nexus", "Audio", "Localization", "Settings", "SaveSystem"
+  ]
+}

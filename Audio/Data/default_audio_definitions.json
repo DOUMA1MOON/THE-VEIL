@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "notes": "Asset-neutral example definitions. Runtime adapters resolve native clips.",
+  "buses": ["Master","Music","SFX","UI","Dialogue","Ambient","Combat","NPC","Nexus","Cinematic","Environment"],
+  "surfaces": ["Asphalt","Dirt","Stone","Metal","Wood","Water","Grass","Sand","Snow","Mud"],
+  "musicStates": ["Exploration","Village","City","Forest","Danger","Combat","Stealth","Mystery","Investigation","Story","Cinematic","Nexus","TOA","Finale","Silence"],
+  "nexusStates": ["Normal","Humor","Analysis","Protection","Combat","Crisis","PrivateWithTOA"]
+}

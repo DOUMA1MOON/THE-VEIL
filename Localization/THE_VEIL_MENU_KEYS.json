@@ -1,0 +1,102 @@
+{
+  "intro.motto": {
+    "ru": "Наше ограничение — это наши мысли.",
+    "uz": "Bizning cheklovimiz — bu bizning fikrlarimiz.",
+    "en": "Our limitation is our thoughts."
+  },
+  "menu.new_game": {
+    "ru": "Новая игра",
+    "uz": "Yangi o‘yin",
+    "en": "New Game"
+  },
+  "menu.continue": {
+    "ru": "Продолжить",
+    "uz": "Davom etish",
+    "en": "Continue"
+  },
+  "menu.free_world": {
+    "ru": "Свободный мир",
+    "uz": "Erkin dunyo",
+    "en": "Free World"
+  },
+  "menu.settings": {
+    "ru": "Настройки",
+    "uz": "Sozlamalar",
+    "en": "Settings"
+  },
+  "menu.save_exit": {
+    "ru": "Сохранить и выйти",
+    "uz": "Saqlash va chiqish",
+    "en": "Save & Exit"
+  },
+  "menu.exit": {
+    "ru": "Выйти",
+    "uz": "Chiqish",
+    "en": "Exit"
+  },
+  "ui.controls.movement": {
+    "ru": "Движение",
+    "uz": "Harakat",
+    "en": "Movement"
+  },
+  "ui.controls.camera": {
+    "ru": "Камера",
+    "uz": "Kamera",
+    "en": "Camera"
+  },
+  "ui.controls.sprint": {
+    "ru": "Бег",
+    "uz": "Yugurish",
+    "en": "Sprint"
+  },
+  "ui.controls.crouch": {
+    "ru": "Присесть",
+    "uz": "Cho‘kkalash",
+    "en": "Crouch"
+  },
+  "ui.controls.jump": {
+    "ru": "Прыжок",
+    "uz": "Sakrash",
+    "en": "Jump"
+  },
+  "ui.controls.attack": {
+    "ru": "Атака",
+    "uz": "Hujum",
+    "en": "Attack"
+  },
+  "ui.controls.aim": {
+    "ru": "Прицел",
+    "uz": "Nishon",
+    "en": "Aim"
+  },
+  "ui.controls.reload": {
+    "ru": "Перезарядка",
+    "uz": "Qayta o‘qlash",
+    "en": "Reload"
+  },
+  "ui.controls.interact": {
+    "ru": "Взаимодействие",
+    "uz": "O‘zaro ta’sir",
+    "en": "Interact"
+  },
+  "ui.controls.inventory": {
+    "ru": "Инвентарь",
+    "uz": "Inventar",
+    "en": "Inventory"
+  },
+  "ui.controls.quests": {
+    "ru": "Задания",
+    "uz": "Vazifalar",
+    "en": "Quests"
+  },
+  "ui.controls.map": {
+    "ru": "Карта",
+    "uz": "Xarita",
+    "en": "Map"
+  },
+  "ui.controls.pause": {
+    "ru": "Пауза",
+    "uz": "Pauza",
+    "en": "Pause"
+  }
+}

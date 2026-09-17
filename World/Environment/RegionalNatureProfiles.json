@@ -1,0 +1,71 @@
+{
+  "regions": [
+    {
+      "id": "village_fields",
+      "ground": [
+        "grass",
+        "soil",
+        "wildflowers"
+      ],
+      "flora": [
+        "meadow_flower",
+        "tall_grass"
+      ],
+      "water": "small_stream"
+    },
+    {
+      "id": "forest_river",
+      "ground": [
+        "moss",
+        "grass",
+        "leaf_litter"
+      ],
+      "flora": [
+        "fern",
+        "wildflower",
+        "shrub"
+      ],
+      "water": "river"
+    },
+    {
+      "id": "mountain_industry",
+      "ground": [
+        "stone",
+        "dry_grass",
+        "soil"
+      ],
+      "flora": [
+        "mountain_grass",
+        "shrub"
+      ],
+      "water": "spring"
+    },
+    {
+      "id": "urban_district",
+      "ground": [
+        "concrete",
+        "asphalt",
+        "planter_soil"
+      ],
+      "flora": [
+        "street_tree",
+        "ornamental_grass"
+      ],
+      "water": "urban_water"
+    },
+    {
+      "id": "remote_wilderness",
+      "ground": [
+        "grass",
+        "rock",
+        "sand"
+      ],
+      "flora": [
+        "wildflower",
+        "thorn_shrub",
+        "tall_grass"
+      ],
+      "water": "natural_pool"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "status": "static_qa_passed",
+  "passes": 12,
+  "passed": 12,
+  "checks": [
+    {
+      "check": "all_source_files_readable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_csproj_valid_xml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "project_references_resolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "android_host_files_present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "characters_validate_restored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "world_validator_fixed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "localization_files_sane",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio_contracts_fixed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mobile_controls_reference_characters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_error_patterns_removed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_duplicate_source_paths",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_not_implemented_stubs",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "note": "Static inspection only. Final Windows build/APK creation must still be confirmed by dotnet build on the target machine."
+}

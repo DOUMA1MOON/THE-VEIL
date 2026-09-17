@@ -1,0 +1,28 @@
+{
+  "modules": {
+    "World": true,
+    "Characters": true,
+    "NPC": true,
+    "Combat": true,
+    "Inventory": true,
+    "Quests": true,
+    "Dialogue": true,
+    "Nexus": true,
+    "Audio": true,
+    "Localization": true,
+    "Settings": true,
+    "SaveSystem": true,
+    "UI": true,
+    "Story": true
+  },
+  "all_modules": true,
+  "csharp_balance_errors": [],
+  "broken_project_references": [],
+  "feature_checks": {
+    "THE VEIL title": true,
+    "TOA Enough": true,
+    "Nexus restrained": true,
+    "world expansion": true,
+    "nature profiles": true
+  }
+}

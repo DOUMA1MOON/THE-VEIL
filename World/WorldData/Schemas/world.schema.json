@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldDefinition",
+  "type": "object",
+  "required": ["regions", "locations", "pointsOfInterest", "roads"],
+  "properties": {
+    "regions": { "type": "array" },
+    "locations": { "type": "array" },
+    "pointsOfInterest": { "type": "array" },
+    "roads": { "type": "array" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,1 @@
+using Game.UI.Accessibility;using Game.UI.Events;using Game.UI.Interfaces;using Game.UI.Themes;namespace Game.UI.Core;public sealed record UiRuntime(UiEventBus EventBus,IUiNavigator Navigator,UiTheme Theme,UiAccessibilityState Accessibility);

@@ -1,0 +1,1 @@
+namespace Game.UI.Localization; public sealed record UiTextKey { public string Key {get;} public UiTextKey(string key){if(string.IsNullOrWhiteSpace(key))throw new ArgumentException("UI localization key cannot be blank",nameof(key));Key=key;} }

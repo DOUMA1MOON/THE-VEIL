@@ -1,0 +1,3 @@
+namespace Game.Inventory.Integration;
+public interface IInventoryAudioHooks { void Pickup(string itemId); void Drop(string itemId); void Equip(string itemId); void Unequip(string itemId); void Use(string itemId); void Reload(string weaponId); void ContainerOpen(string containerId); void ContainerClose(string containerId); void Error(string localizationKey); }
+public sealed class AudioIntegration { private readonly IInventoryAudioHooks _audio; public AudioIntegration(IInventoryAudioHooks audio)=>_audio=audio??throw new ArgumentNullException(nameof(audio)); public IInventoryAudioHooks Hooks=>_audio; }

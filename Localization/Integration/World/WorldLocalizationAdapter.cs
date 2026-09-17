@@ -1,0 +1,1 @@
+using Game.Localization.Core; using Game.Localization.Provider; namespace Game.Localization.Integration.world; public interface WorldLocalizationAdapter { string Resolve(LocalizedText text,LocalizationProvider provider)=>provider.Get(text).Text; }

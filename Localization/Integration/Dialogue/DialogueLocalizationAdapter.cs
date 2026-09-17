@@ -1,0 +1,1 @@
+using Game.Localization.Core; using Game.Localization.Provider; namespace Game.Localization.Integration.dialogue; public interface DialogueLocalizationAdapter { string ResolveLine(LocalizationKey lineKey,LocalizationProvider provider)=>provider.Get(lineKey).Text; }

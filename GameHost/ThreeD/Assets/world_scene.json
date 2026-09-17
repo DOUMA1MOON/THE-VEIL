@@ -1,0 +1,11 @@
+{
+  "scene":"THE_VEIL_WORLD",
+  "sky":"starfield",
+  "terrain":"world_block",
+  "entities":[
+    {"id":"toa","model":"toa_character.obj","role":"mysterious_creator"},
+    {"id":"nexus","model":"nexus_character.obj","role":"ai_butler_guardian"}
+  ],
+  "modes":["story","free_world"],
+  "controls":["move","look","walk","sprint","crouch","jump","attack","aim","reload","interact","inventory","quest_log","map","pause"]
+}
